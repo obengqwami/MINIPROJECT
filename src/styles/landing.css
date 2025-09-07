@@ -8,7 +8,7 @@
 }
 
 html, body, #root { height: 100%; }
-body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--white); color: var(--text-main); overflow-x: hidden;overflow-y: visible; }
+body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--white); color: var(--text-main); overflow-x: hidden; }
 
 .bg-blobs { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
 .bg-blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .45; animation: blobFloat 18s ease-in-out infinite alternate; mix-blend-mode: lighten; }
